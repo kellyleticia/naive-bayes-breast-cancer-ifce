@@ -1,0 +1,22 @@
+# Ambiente virtual
+.venv/
+env/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modelo treinado 
+*.pkl
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
